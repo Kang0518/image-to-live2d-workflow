@@ -1,4 +1,4 @@
 interface:
-  display_name: "image-to-live2D-workflow"
-  short_description: "从立绘拆件到桌宠验收，按制作阶段复用 Live2D 实战经验"
-  default_prompt: "使用 $image-to-live2d-workflow，按当前任务选读相关阶段，保留已验收版本。"
+  display_name: "Live2D 角色自适应工作流"
+  short_description: "按角色原画和动作目标选择拆件、绑定、表演与实渲验收方案"
+  default_prompt: "使用 $image-to-live2d-workflow，按角色结构与动作目标选择制作或诊断步骤，不套用历史角色参数。"

@@ -1,12 +1,12 @@
 # image-to-live2d-workflow
 
-一个用于 Live2D 桌宠的制作与验收 Skill。它让助手先确定已通过验收的版本，再针对具体画面调整动作，最后用相同时间点的预览对比结果。它本身不生成模型。
+面向不同画风、体型和服装的 Live2D 制作决策与验收 Skill。先根据**本角色的结构、目标动作与运行端**判断要拆什么、何时补图和怎样验收。已有模型可以从问题帧直接排查。工作流本身不生成模型，也不预设角色参数。
 
 ## 致谢与引用
 
 特别感谢 **mvrks-inc 团队及所有贡献者**开发的 [image-to-live2d](https://github.com/mvrks-inc/image-to-live2d)。从单张立绘拆件、补画遮挡区域到构建 Cubism 运行时模型和预览动作，这些能力让我们能逐帧检查桌宠的实际表现。
 
-本仓库是独立的配套工作流，补充了克里斯项目中的动作精修、回归检查和交接经验，不是上游官方版本。上游工具请单独安装，参见[英文使用指南](https://github.com/mvrks-inc/image-to-live2d/blob/main/README.en.md)和[上游 Apache-2.0 许可证](https://github.com/mvrks-inc/image-to-live2d/blob/main/LICENSE)。本仓库不附带上游程序、Cubism SDK 或角色素材。
+本仓库是独立的配套工作流，提供角色分析、动作精修、回归检查和交接方法，不是上游官方版本。上游工具请单独安装，参见[英文使用指南](https://github.com/mvrks-inc/image-to-live2d/blob/main/README.en.md)和[上游 Apache-2.0 许可证](https://github.com/mvrks-inc/image-to-live2d/blob/main/LICENSE)。本仓库不附带上游程序、Cubism SDK 或角色素材。
 
 ## 安装
 
@@ -24,6 +24,10 @@ git clone https://github.com/Kang0518/image-to-live2d-workflow.git "$HOME\.skill
 
 > 用 $image-to-live2d 检查 character.png 和构建环境，配合 $image-to-live2d-workflow 先输出拆件与补图对照。等我确认后再做眨眼和待机，交付模型 ZIP 和预览视频。
 
+**换一种角色**：
+
+> 用 $image-to-live2d-workflow 分析这张短发、眼镜、百褶裙角色图。目标是半身问候。列出可见结构、手与眼镜的遮挡风险、最少补图和验证姿态。先不做全身模拟。
+
 **修复已有动作**：提供模型包、基线预览和问题时间点。
 
 > 用 $image-to-live2d-workflow 检查 wave.zip。挥手到 1.2 秒时袖口露缝，请用 $image-to-live2d 在副本上修复。保留参数 ID，对比 1.1、1.2、1.3 秒的画面，并检查回到待机后能否复位。
@@ -32,4 +36,4 @@ git clone https://github.com/Kang0518/image-to-live2d-workflow.git "$HOME\.skill
 
 ## 按问题查阅
 
-[素材拆件](references/art.md) · [绑定与动作](references/motion.md) · [衣发惯性](references/secondary.md) · [交付验收](references/release.md) · [项目交接](references/README.md)
+从 [任务导航](SKILL.md) 选读，不必整库加载。新角色先用 [角色分析表](references/character-analysis.md)；修复先用 [诊断表](references/diagnostics.md)。[案例库](references/README.md) 收录具体项目证据，不作为新角色的默认模板。参见 [制作阶段与证据等级](references/workflow.md)：一个项目实测通过，不代表新发型、服装或运行端已经验证。

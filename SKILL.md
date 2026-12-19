@@ -1,16 +1,17 @@
 ---
 name: image-to-live2d-workflow
-description: Live2D 桌宠分阶段制作、动作精修、验收与多会话交接。适用于克里斯项目续作或复用其制作经验。
+description: 按角色原画、动作目标与运行环境规划 Live2D 拆件、补图、绑定和表演，诊断形变与交互问题，组织实渲验收及交接。适用于新角色、现有模型精修和桌宠集成。
 ---
 
-# image-to-live2D-workflow
+# 角色自适应 Live2D 工作流
 
-先确定任务阶段和已验收基线。只读对应小节，跨阶段再补读；不默认加载历史、全量 JSON、日志或视频。通用构建工具仍用独立的 `image-to-live2d`，仅在需要时查对应文档。
+先确认用户要规划、制作还是评审。新角色从可见结构和目标动作出发；旧模型先核实已验收基线、参数与宿主。保留原图和旧版本，在副本上工作。只读当前任务所需章节，不默认加载案例、全量日志或视频。
 
-- 立绘、GIF 对照、分格验收与拆件 → [素材](references/art.md)
-- 关节断缝、翻掌、全身发力与头部形变 → [绑定与动作](references/motion.md)
-- 甩发像硬扇、发片突现、衣摆僵直 → [衣发分段与惯性](references/secondary.md)
-- 构建、分组对照、网格回归与桌宠复位 → [验收](references/release.md)
-- 克里斯项目定位、接力补充 → [交接](references/README.md)
+- 新角色 → [制作阶段](references/workflow.md) + [角色分析](references/character-analysis.md)
+- 原画、GIF、局部补绘 → [素材](references/art.md)；网格与遮挡 → [绑定](references/rigging.md)
+- 表情与辨识度 → [面部](references/face.md)；动作节奏 → [表演](references/motion.md)；衣发饰品 → [次级运动](references/secondary.md)
+- 待机、点击与控制权 → [交互](references/interaction.md)；问题定位 → [诊断](references/diagnostics.md)
+- 对照与回归 → [验收](references/validation.md)；打包与接力 → [交付](references/release.md)
+- 仅按需查 [历史案例与证据](references/README.md)，不继承案例的角色设定、参数或验收结论。
 
-在副本上修改，保留原图、参数 ID 和已验收版本。先用问题帧验证假设，再按交付范围验收。只汇报变化、证据、限制和下一步。
+实际构建可配合独立的 `image-to-live2d`。没有实渲证据时标为建议或未测；不得将方案当作成品。
