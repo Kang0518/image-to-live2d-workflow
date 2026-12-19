@@ -9,6 +9,7 @@ description: 按角色原画、动作目标与运行环境规划 Live2D 拆件�
 
 - 新角色 → [制作阶段](references/workflow.md) + [角色分析](references/character-analysis.md)
 - 原画、GIF、局部补绘 → [素材](references/art.md)；网格与遮挡 → [绑定](references/rigging.md)
+- 动作、表情、待机可选用 [人物设定](references/character-analysis.md#persona)；未提供时按当前目标继续，不要求补填。
 - 表情与辨识度 → [面部](references/face.md)；动作节奏 → [表演](references/motion.md)；衣发饰品 → [次级运动](references/secondary.md)
 - 待机、点击与控制权 → [交互](references/interaction.md)；问题定位 → [诊断](references/diagnostics.md)
 - 对照与回归 → [验收](references/validation.md)；打包与接力 → [交付](references/release.md)

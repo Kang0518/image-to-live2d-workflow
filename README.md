@@ -24,6 +24,10 @@ git clone https://github.com/Kang0518/image-to-live2d-workflow.git "$HOME\.skill
 
 > 用 $image-to-live2d 检查 character.png 和构建环境，配合 $image-to-live2d-workflow 先输出拆件与补图对照。等我确认后再做眨眼和待机，交付模型 ZIP 和预览视频。
 
+**人设可选**：可以只给动作目标，也可以附上一句性格描述或指定角色卡。详见[人设如何影响表演](references/character-analysis.md#persona)。
+
+> 用 $image-to-live2d-workflow 设计挥手。她平时内向，这次见到久别的朋友格外兴奋。让动作和笑容比平时更明显，结束后回归原有待机。
+
 **换一种角色**：
 
 > 用 $image-to-live2d-workflow 分析这张短发、眼镜、百褶裙角色图。目标是半身问候。列出可见结构、手与眼镜的遮挡风险、最少补图和验证姿态。先不做全身模拟。
