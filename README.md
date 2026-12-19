@@ -6,7 +6,16 @@
 
 特别感谢 **mvrks-inc 团队及所有贡献者**开发的 [image-to-live2d](https://github.com/mvrks-inc/image-to-live2d)。从单张立绘拆件、补画遮挡区域到构建 Cubism 运行时模型和预览动作，这些能力让我们能逐帧检查桌宠的实际表现。
 
-本仓库是独立的配套工作流，提供角色分析、动作精修、回归检查和交接方法，不是上游官方版本。上游工具请单独安装，参见[英文使用指南](https://github.com/mvrks-inc/image-to-live2d/blob/main/README.en.md)和[上游 Apache-2.0 许可证](https://github.com/mvrks-inc/image-to-live2d/blob/main/LICENSE)。本仓库不附带上游程序、Cubism SDK 或角色素材。
+本仓库是独立的配套工作流，提供角色分析、动作精修、回归检查和交接方法，不是上游官方版本。上游工具请单独安装，参见[英文使用指南](https://github.com/mvrks-inc/image-to-live2d/blob/main/README.en.md)。本仓库不附带上游程序、Cubism SDK 或角色素材。
+
+## 许可与商用
+
+- **本工作流**：除另有标注的第三方内容外，本仓库的原创 Skill 指令、参考文档和配置按 [GNU 通用公共许可证第 3 版](LICENSE) 授权（`GPL-3.0-only`，仅第 3 版）。
+- **上游工具**：[mvrks-inc/image-to-live2d](https://github.com/mvrks-inc/image-to-live2d) 适用其自身的 [Apache License 2.0](https://github.com/mvrks-inc/image-to-live2d/blob/main/LICENSE)。本仓库的许可不改变上游授权。再分发上游内容时须遵守其条款，包括保留适用的版权声明、许可证和 NOTICE（如有），并标明对文件的修改。
+
+可以商业使用、修改，也可以免费或收费再分发本工作流。再分发时须遵守 GPLv3，包括随附许可证、保留适用声明、对修改作显著说明并注明日期；分发受许可约束的修改版时须按 GPLv3 授权，分发非源码形式时须按规定提供相应源码。不得额外禁止接收者再分发或转售。
+
+仅使用本工作流制作模型、动画或接受商业委托，不会自动使独立成果适用 GPLv3。若交付物包含本工作流的受保护内容，需另行判断适用条款。角色、原画、素材和 Cubism SDK 的使用与商用权限需分别确认。
 
 ## 安装
 
